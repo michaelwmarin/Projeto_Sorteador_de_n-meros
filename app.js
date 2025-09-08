@@ -16,12 +16,11 @@ function alterarEstadoBotoesReiniciar() {
                 botao.classList.remove('container__botao');
                 botao.classList.add('container__botao-desabilitado');
         }
-    document.getElementById('btn-sortear').removeAttribute('disabled');
-    document.getElementById('btn-reiniciar').setAttribute('disabled', true);
+
 }
 
 function alterarEstadoBotoesSortear() {
-    let botao = document.getElementById('btn-reiniciar');
+    let botao = document.getElementById('btn-sortear');
         if (botao.classList.contains('container__botao-desabilitado')) {
                 botao.classList.remove('container__botao-desabilitado');
                 botao.classList.add('container__botao');
@@ -51,9 +50,10 @@ function sortear(){
 
         sorteados.push(numero);
 
-    }
+        alterarEstadoBotoesSortear(); 
+        alterarEstadoBotoesReiniciar();
 
-    alterarEstadoBotoesReiniciar(); 
+    }
 
     exibirResultado(sorteados);
 
@@ -71,5 +71,8 @@ function limparCampo() {
 function reiniciar() {
     limparCampo();
     alterarEstadoBotoesSortear();
+    alterarEstadoBotoesReiniciar();
     exibirResultado([]);
+    document.getElementById('btn-sortear').removeAttribute('disabled');
+    document.getElementById('btn-reiniciar').setAttribute('disabled', true);
 }

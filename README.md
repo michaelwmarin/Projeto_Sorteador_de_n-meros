@@ -1,9 +1,5 @@
 # 🎲 Sorteador de Números
 
-> **⚠️ Status do Projeto: Em Manutenção ⚠️**
->
-> Este projeto está passando por melhorias e atualizações. Novas funcionalidades poderão ser adicionadas em breve.
-
 Uma aplicação web simples e com um design futurista para sortear números. O usuário pode definir a quantidade de números a serem sorteados, bem como o intervalo (número inicial e final) do sorteio.
 
 ## ✨ Funcionalidades
